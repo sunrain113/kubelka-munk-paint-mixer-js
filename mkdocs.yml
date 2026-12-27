@@ -1,0 +1,8 @@
+site_name: kubelka-munk-paint-mixer-js
+site_description: Zero-dependency 10-band Kubelka-Munk subtractive paint mixer, CIEDE2000 scorer, and reverse Hex-to-paint recipe solver in vanilla JS.
+site_url: https://kubelka-munk-paint-mixer-js.readthedocs.io/en/latest/
+docs_dir: rtd-docs
+theme:
+  name: readthedocs
+nav:
+  - Overview & Pigment Math: index.md

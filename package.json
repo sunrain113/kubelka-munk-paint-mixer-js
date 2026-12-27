@@ -1,0 +1,36 @@
+{
+  "name": "kubelka-munk-paint-mixer-js",
+  "version": "1.0.0",
+  "description": "Zero-dependency 10-band Kubelka-Munk subtractive paint mixer, CIEDE2000 perceptual accuracy scorer, and seeded reverse Hex-to-paint recipe solver in vanilla JS.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "test": "node --test test/mixer.test.js"
+  },
+  "homepage": "https://colormatchinggame.io/paint-mixing-game",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sunrain113/kubelka-munk-paint-mixer-js.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sunrain113/kubelka-munk-paint-mixer-js/issues"
+  },
+  "keywords": [
+    "kubelka-munk",
+    "paint-mixing",
+    "subtractive-color",
+    "ciede2000",
+    "color-theory",
+    "color-matching",
+    "vanilla-js",
+    "zero-dependency"
+  ],
+  "author": "Jack Song (https://colormatchinggame.io/)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

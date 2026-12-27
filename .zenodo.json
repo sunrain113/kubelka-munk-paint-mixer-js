@@ -1,0 +1,42 @@
+{
+  "title": "kubelka-munk-paint-mixer-js: Zero-Dependency 10-Band Kubelka-Munk Subtractive Paint Mixer & CIEDE2000 Hex-to-Paint Solver in Vanilla JS",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Song, Jack",
+      "affiliation": "Color Matching Game"
+    }
+  ],
+  "description": "Zero-dependency ECMAScript module implementing 10-band Kubelka-Munk subtractive reflectance mixing across six artist pigments (Cadmium Red, Cadmium Yellow, Cobalt Blue, Magenta, Titanium White, Ivory Black), CIEDE2000 perceptual Delta-E00 scoring, 40 preset paint formulas, and a seeded coordinate-descent reverse Hex-to-paint recipe solver.",
+  "keywords": [
+    "kubelka-munk",
+    "subtractive color mixing",
+    "ciede2000",
+    "paint mixing",
+    "color theory",
+    "javascript"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://colormatchinggame.io/paint-mixing-game",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://colormatchinggame.io/",
+      "relation": "isReferencedBy",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://colormatchinggame.io/color-theory",
+      "relation": "isReferencedBy",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://colormatchinggame.io/guides/color-mixing-chart",
+      "relation": "isReferencedBy",
+      "resource_type": "publication-softwaredocumentation"
+    }
+  ]
+}
