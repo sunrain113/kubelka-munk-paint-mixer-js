@@ -63,6 +63,7 @@ npm test
 
 - **GitHub Pages Sandbox:** [sunrain113.github.io/kubelka-munk-paint-mixer-js](https://sunrain113.github.io/kubelka-munk-paint-mixer-js/)
 - **Read the Docs Specification:** [kubelka-munk-paint-mixer-js.readthedocs.io](https://kubelka-munk-paint-mixer-js.readthedocs.io/en/latest/)
+- **CERN Zenodo DOI Archive:** [doi.org/10.5281/zenodo.25678441](https://doi.org/10.5281/zenodo.25678441)
 - **Figshare DOI Archive:** [doi.org/10.6084/m9.figshare.35497264](https://doi.org/10.6084/m9.figshare.35497264)
 - **Internet Archive:** [archive.org/details/kubelka-munk-paint-mixer-js-v1.0.0](https://archive.org/details/kubelka-munk-paint-mixer-js-v1.0.0)
 - **Hugging Face Static Space:** [huggingface.co/spaces/jacksong113/kubelka-munk-paint-mixer](https://huggingface.co/spaces/jacksong113/kubelka-munk-paint-mixer)
