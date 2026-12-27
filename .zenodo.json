@@ -37,6 +37,21 @@
       "identifier": "https://colormatchinggame.io/guides/color-mixing-chart",
       "relation": "isReferencedBy",
       "resource_type": "publication-softwaredocumentation"
+    },
+    {
+      "identifier": "https://kubelka-munk-paint-mixer-js.readthedocs.io/en/latest/",
+      "relation": "isDocumentedBy",
+      "resource_type": "publication-softwaredocumentation"
+    },
+    {
+      "identifier": "https://sunrain113.github.io/kubelka-munk-paint-mixer-js/",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://doi.org/10.6084/m9.figshare.35497264",
+      "relation": "references",
+      "resource_type": "software"
     }
   ]
 }

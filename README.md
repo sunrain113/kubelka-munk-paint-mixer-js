@@ -59,6 +59,17 @@ Zero external dependencies required (Node.js 18+ built-in test runner):
 npm test
 ```
 
+## Official Mirrors & Archival Copies
+
+- **GitHub Pages Sandbox:** [sunrain113.github.io/kubelka-munk-paint-mixer-js](https://sunrain113.github.io/kubelka-munk-paint-mixer-js/)
+- **Read the Docs Specification:** [kubelka-munk-paint-mixer-js.readthedocs.io](https://kubelka-munk-paint-mixer-js.readthedocs.io/en/latest/)
+- **Figshare DOI Archive:** [doi.org/10.6084/m9.figshare.35497264](https://doi.org/10.6084/m9.figshare.35497264)
+- **Internet Archive:** [archive.org/details/kubelka-munk-paint-mixer-js-v1.0.0](https://archive.org/details/kubelka-munk-paint-mixer-js-v1.0.0)
+- **Hugging Face Static Space:** [huggingface.co/spaces/jacksong113/kubelka-munk-paint-mixer](https://huggingface.co/spaces/jacksong113/kubelka-munk-paint-mixer)
+- **Codeberg Repository & Pages:** [codeberg.org/jacksong/kubelka-munk-paint-mixer-js](https://codeberg.org/jacksong/kubelka-munk-paint-mixer-js) · [jacksong.codeberg.page/kubelka-munk-paint-mixer-js](https://jacksong.codeberg.page/kubelka-munk-paint-mixer-js/)
+- **GitLab Mirror:** [gitlab.com/szengning/kubelka-munk-paint-mixer-js](https://gitlab.com/szengning/kubelka-munk-paint-mixer-js)
+- **Black Duck Open Hub:** [openhub.net/p/kubelka-munk-paint-mixer-js](https://openhub.net/p/kubelka-munk-paint-mixer-js)
+
 ## License
 
 MIT © 2026 [Jack Song — Color Matching Game](https://colormatchinggame.io/)
