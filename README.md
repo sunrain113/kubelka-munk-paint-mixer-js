@@ -70,6 +70,8 @@ npm test
 - **Codeberg Repository & Pages:** [codeberg.org/jacksong/kubelka-munk-paint-mixer-js](https://codeberg.org/jacksong/kubelka-munk-paint-mixer-js) · [jacksong.codeberg.page/kubelka-munk-paint-mixer-js](https://jacksong.codeberg.page/kubelka-munk-paint-mixer-js/)
 - **GitLab Mirror:** [gitlab.com/szengning/kubelka-munk-paint-mixer-js](https://gitlab.com/szengning/kubelka-munk-paint-mixer-js)
 - **Black Duck Open Hub:** [openhub.net/p/kubelka-munk-paint-mixer-js](https://openhub.net/p/kubelka-munk-paint-mixer-js)
+- **Interactive Micro-Demos & Live Listings:** [CodePen](https://codepen.io/Jack-Song/pen/KwqPawX) · [JSFiddle](https://jsfiddle.net/jacksong113/s9e5L4qn/) · [Game Jolt](https://gamejolt.com/games/color-matching-game-paint-mixer/1139636) · [iDev.Games](https://idev.games/game/color-matching-game-kubelka-munk-paint) · [Wordleverse](https://wordleverse.net/games/color-matching-game-7)
+- **Community Showcases:** [HTML5 Game Devs Forum](https://www.html5gamedevs.com/topic/78640-color-matching-game-%E2%80%94-zero-dependency-10-band-kubelka-munk-subtractive-paint-mixer-ciede2000-hex-solver-vanilla-js/) · [itch.io Devlog #1](https://sunrain113.itch.io/color-matching-game/devlog/1925632/devlog-1-10-band-kubelka-munk-paint-mixer-ciede2000-hex-solver-live-open-source-sandboxes) · [itch.io Release Post](https://itch.io/t/7990792/color-matching-game-free-6-tube-kubelka-munk-subtractive-paint-mixer-browser-no-signup) · [Peerlist Scroll](https://peerlist.io/scroll/post/ACTHBARERKB9JOG8DHE7MG7LJNEDJL)
 
 ## License
 
